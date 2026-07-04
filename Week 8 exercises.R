@@ -14,7 +14,6 @@ View(high_scorers)
 # ---------------------------------------------------------
 # 2. Arrange dataset in ascending order by coursework_mark
 # ---------------------------------------------------------
-# Note: Using 'coursework_mark' as per the dataset structure in the lecture
 arranged_data <- student_data %>% arrange(coursework_mark)
 View(arranged_data)
 
@@ -45,7 +44,7 @@ head(student_data)
 # ---------------------------------------------------------
 # 6. Identify and detect outliers (using final_exam_mark)
 # ---------------------------------------------------------
-# A. Visual Detection using Boxplot
+# A.Boxplot
 boxplot(student_data$final_exam_mark, 
         main = "Boxplot to Detect Outliers", 
         ylab = "Final Exam Mark",
